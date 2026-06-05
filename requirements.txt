@@ -1,0 +1,11 @@
+# pdf2obsidian — required Python packages
+# Pin the engine version so WSL2 / Mac mini reproduce the same behavior.
+# Bump intentionally and verify before merging.
+
+marker-pdf[full]==1.10.2
+
+# Server framework (required when launching marker_server)
+starlette==1.2.1
+fastapi==0.136.3
+uvicorn==0.49.0
+python-multipart==0.0.32

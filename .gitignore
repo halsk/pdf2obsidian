@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Python (the installer creates a venv outside this repo; in case anyone
+# experiments inside, ignore it)
+.venv/
+__pycache__/
+*.pyc
+
+# Logs (in case someone runs the server inside the repo)
+*.log

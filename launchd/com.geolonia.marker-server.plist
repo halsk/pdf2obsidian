@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.geolonia.marker-server</string>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/hal/workspace/marker-server</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/hal/workspace/marker-server/.venv/bin/marker_server</string>
+    <string>--host</string>
+    <string>0.0.0.0</string>
+    <string>--port</string>
+    <string>8001</string>
+  </array>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>KeepAlive</key>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>/Users/hal/Library/Logs/marker-server.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/Users/hal/Library/Logs/marker-server.error.log</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/Users/hal/workspace/marker-server/.venv/bin:/usr/local/bin:/usr/bin:/bin</string>
+  </dict>
+</dict>
+</plist>

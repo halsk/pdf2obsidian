@@ -1,0 +1,15 @@
+[Unit]
+Description=Marker PDF to Markdown server (VikParuchuri/marker, self-hosted)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/hal/workspace/marker-server
+ExecStart=/home/hal/workspace/marker-server/.venv/bin/marker_server --host 0.0.0.0 --port 8001
+Restart=always
+RestartSec=5
+Environment=PATH=/home/hal/workspace/marker-server/.venv/bin:/usr/local/bin:/usr/bin:/bin
+Environment=HOME=/home/hal
+
+[Install]
+WantedBy=default.target
