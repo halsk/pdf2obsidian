@@ -30,7 +30,7 @@ mkdir -p "$HOME/Library/Logs"
 # 4. Deploy launchd plist (replace hardcoded /Users/hal with current $HOME)
 PLIST_DEST="$HOME/Library/LaunchAgents/$LABEL.plist"
 mkdir -p "$HOME/Library/LaunchAgents"
-sed -e "s|/Users/hal|$HOME|g" -e "s|--port</string>\\s*<string>8001|--port</string><string>$PORT|g" \
+sed -e "s|/Users/hal|$HOME|g" -e "s|<string>8001</string>|<string>$PORT</string>|g" \
   "$REPO_DIR/launchd/$LABEL.plist" \
   > "$PLIST_DEST"
 
